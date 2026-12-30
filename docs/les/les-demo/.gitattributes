@@ -1,0 +1,7 @@
+# build.sh must keep LF so it stays runnable under MSYS2 / Linux
+*.sh text eol=lf
+
+# demo sources and docs are UTF-8 text
+*.cpp text
+*.h text
+*.md text

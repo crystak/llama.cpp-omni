@@ -1,0 +1,8 @@
+# built artifacts — not source
+*.exe
+*.o
+*.obj
+*.err
+
+# generated at first run by ensure_library()
+lib.bin
